@@ -1,11 +1,11 @@
 // HYSCORE 1124 — THE ANDERS & PARTNERS STORE in the walk (blender/store1124.py; packed by tools/store1124_pack.py).
-// OFF unless the page is opened with ?store (the local STORE PREVIEW launcher in walk/) AND data/store.json
-// exists. When on, it merges the store into the level before the walk starts: its two stops, the moves through the
+// 1128 Joe ("go for store in hyscore"): ON by default, public build included, whenever data/store.json exists;
+// ?store=0 walks the old floor without it. When on, it merges the store into the level before the walk starts: its two stops, the moves through the
 // new doorway, the Palace panoramas/moves that now show that doorway, the rings to and from it, its inspect cards and
-// its map zone. Nothing else changes; without ?store the walk is exactly the shipped one.
+// its map zone. Nothing else changes; with ?store=0 the walk is exactly the pre-store one.
 'use strict';
 (function () {
-  const ON = /[?&]store(=1|&|$)/.test(location.search);
+  const ON = !/[?&]store=0(&|$)/.test(location.search);
   if (!ON || !window.GW) return;
   const orig = GW.init.bind(GW);
   GW.init = async function (L) {

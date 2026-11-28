@@ -1,0 +1,566 @@
+{
+ "version": 1,
+ "built": "2026-11-24",
+ "nodes": {
+  "store_in": {
+   "area": "ANDERS & PARTNERS",
+   "pos": [
+    -7.25,
+    31.45,
+    1.6
+   ],
+   "heading": 318,
+   "pano": "data/store/pano/store_in.webp",
+   "hotspots": [
+    {
+     "kind": "walk",
+     "to": "palace_mid",
+     "yaw": 193.69,
+     "pitch": -22.0,
+     "clip": "data/store/clips/store_in__palace_mid",
+     "label": ""
+    },
+    {
+     "kind": "walk",
+     "to": "hallway",
+     "yaw": 137.96,
+     "pitch": -22.0,
+     "clip": "data/store/clips/store_in__hallway",
+     "label": ""
+    },
+    {
+     "kind": "walk",
+     "to": "store_table",
+     "yaw": 288.43,
+     "pitch": -22.0,
+     "clip": "data/store/clips/store_in__store_table",
+     "label": ""
+    },
+    {
+     "kind": "walk",
+     "to": "store_pump",
+     "yaw": 304.29,
+     "pitch": -22.0,
+     "clip": "data/store/clips/store_in__store_pump",
+     "label": ""
+    },
+    {
+     "kind": "inspect",
+     "exhibit": "STORE_ersn",
+     "yaw": 333.43,
+     "pitch": -2.77,
+     "label": "ER$N: THE HOME GAME"
+    },
+    {
+     "kind": "inspect",
+     "exhibit": "STORE_feat_temple_box",
+     "yaw": 313.56,
+     "pitch": -7.45,
+     "label": "THE TEMPLE: THE BOX"
+    },
+    {
+     "kind": "inspect",
+     "exhibit": "STORE_feat_prophets_kit",
+     "yaw": 319.24,
+     "pitch": -8.17,
+     "label": "THE PROPHETS: THE MÜNSTER KIT"
+    },
+    {
+     "kind": "inspect",
+     "exhibit": "STORE_feat_strand_gto",
+     "yaw": 326.08,
+     "pitch": -8.94,
+     "label": "THE STRAND ON GRAND: GET THEM OUT"
+    },
+    {
+     "kind": "inspect",
+     "exhibit": "STORE_pegs",
+     "yaw": 298.35,
+     "pitch": -0.73,
+     "label": "THE CARD GAMES"
+    },
+    {
+     "kind": "inspect",
+     "exhibit": "STORE_dmm",
+     "yaw": 270.2,
+     "pitch": -5.01,
+     "label": "DEAD MAN'S MILE (from I THOUGHT YOU WERE DEAD)"
+    },
+    {
+     "kind": "inspect",
+     "exhibit": "STORE_tower",
+     "yaw": 333.8,
+     "pitch": 2.73,
+     "label": "THE TOWER"
+    },
+    {
+     "kind": "inspect",
+     "exhibit": "STORE_pump",
+     "yaw": 353.83,
+     "pitch": -17.87,
+     "label": "OiL!: THE HOME GAME"
+    }
+   ],
+   "nav": [
+    {
+     "kind": "room",
+     "to": "palace_mid",
+     "label": "COLEMAN'S PALACE",
+     "sub": "back to the Palace floor",
+     "area": "COLEMAN'S PALACE",
+     "route": [
+      {
+       "to": "palace_mid",
+       "clip": "data/store/clips/store_in__palace_mid",
+       "yaw": 193.69,
+       "pitch": -22.0
+      }
+     ],
+     "dist": 6.0,
+     "yaw": 193.69,
+     "pitch": -22.0
+    },
+    {
+     "kind": "room",
+     "to": "gateway",
+     "label": "HYSCORE GATEWAY",
+     "sub": "down the hallway",
+     "area": "HYSCORE GATEWAY",
+     "route": [
+      {
+       "to": "hallway",
+       "clip": "data/store/clips/store_in__hallway",
+       "yaw": 137.96,
+       "pitch": -22.0
+      },
+      {
+       "to": "hallway_mid",
+       "clip": "data/clips/hallway__hallway_mid",
+       "yaw": 0.0,
+       "pitch": -22.0
+      },
+      {
+       "to": "gateway",
+       "clip": "data/clips/hallway_mid__gateway",
+       "yaw": 0.0,
+       "pitch": -22.0
+      }
+     ],
+     "dist": 18.0,
+     "yaw": 137.96,
+     "pitch": -22.0
+    },
+    {
+     "kind": "spot",
+     "to": "store_table",
+     "label": "THE COUNTER",
+     "sub": "the featured table, the pegs",
+     "area": "ANDERS & PARTNERS",
+     "route": [
+      {
+       "to": "store_table",
+       "clip": "data/store/clips/store_in__store_table",
+       "yaw": 288.43,
+       "pitch": -22.0
+      }
+     ],
+     "dist": 6.0,
+     "yaw": 288.43,
+     "pitch": -22.0
+    }
+   ]
+  },
+  "store_table": {
+   "area": "ANDERS & PARTNERS",
+   "pos": [
+    -11.75,
+    32.95,
+    1.6
+   ],
+   "heading": 35,
+   "pano": "data/store/pano/store_table.webp",
+   "hotspots": [
+    {
+     "kind": "walk",
+     "to": "store_in",
+     "yaw": 108.43,
+     "pitch": -22.0,
+     "clip": "data/store/clips/store_table__store_in",
+     "label": ""
+    },
+    {
+     "kind": "inspect",
+     "exhibit": "STORE_ersn",
+     "yaw": 23.07,
+     "pitch": -3.9,
+     "label": "ER$N: THE HOME GAME"
+    },
+    {
+     "kind": "inspect",
+     "exhibit": "STORE_feat_temple_box",
+     "yaw": 46.01,
+     "pitch": -15.26,
+     "label": "THE TEMPLE: THE BOX"
+    },
+    {
+     "kind": "inspect",
+     "exhibit": "STORE_feat_prophets_kit",
+     "yaw": 55.01,
+     "pitch": -12.7,
+     "label": "THE PROPHETS: THE MÜNSTER KIT"
+    },
+    {
+     "kind": "inspect",
+     "exhibit": "STORE_feat_strand_gto",
+     "yaw": 61.23,
+     "pitch": -10.71,
+     "label": "THE STRAND ON GRAND: GET THEM OUT"
+    },
+    {
+     "kind": "inspect",
+     "exhibit": "STORE_pegs",
+     "yaw": 312.56,
+     "pitch": -1.72,
+     "label": "THE CARD GAMES"
+    },
+    {
+     "kind": "inspect",
+     "exhibit": "STORE_dmm",
+     "yaw": 219.04,
+     "pitch": -14.7,
+     "label": "DEAD MAN'S MILE (from I THOUGHT YOU WERE DEAD)"
+    },
+    {
+     "kind": "inspect",
+     "exhibit": "STORE_tower",
+     "yaw": 22.51,
+     "pitch": 3.82,
+     "label": "THE TOWER"
+    },
+    {
+     "kind": "inspect",
+     "exhibit": "STORE_pump",
+     "yaw": 85.35,
+     "pitch": -7.92,
+     "label": "OiL!: THE HOME GAME"
+    }
+   ],
+   "nav": [
+    {
+     "kind": "spot",
+     "to": "store_in",
+     "label": "THE DOOR",
+     "sub": "",
+     "area": "ANDERS & PARTNERS",
+     "route": [
+      {
+       "to": "store_in",
+       "clip": "data/store/clips/store_table__store_in",
+       "yaw": 108.43,
+       "pitch": -22.0
+      }
+     ],
+     "dist": 6.0,
+     "yaw": 108.43,
+     "pitch": -22.0
+    },
+    {
+     "kind": "room",
+     "to": "palace_mid",
+     "label": "COLEMAN'S PALACE",
+     "sub": "",
+     "area": "COLEMAN'S PALACE",
+     "route": [
+      {
+       "to": "store_in",
+       "clip": "data/store/clips/store_table__store_in",
+       "yaw": 108.43,
+       "pitch": -22.0
+      },
+      {
+       "to": "palace_mid",
+       "clip": "data/store/clips/store_in__palace_mid",
+       "yaw": 193.69,
+       "pitch": -22.0
+      }
+     ],
+     "dist": 12.0,
+     "yaw": 108.43,
+     "pitch": -22.0
+    }
+   ]
+  },
+  "store_pump": {
+   "area": "ANDERS & PARTNERS",
+   "pos": [
+    -9.45,
+    32.95,
+    1.6
+   ],
+   "heading": 81,
+   "pano": "data/store/pano/store_pump.webp",
+   "hotspots": [
+    {
+     "kind": "walk",
+     "to": "store_in",
+     "yaw": 124.29,
+     "pitch": -22.0,
+     "clip": "data/store/clips/store_pump__store_in",
+     "label": ""
+    },
+    {
+     "kind": "inspect",
+     "exhibit": "STORE_ersn",
+     "yaw": 351.92,
+     "pitch": -4.19,
+     "label": "ER$N: THE HOME GAME"
+    },
+    {
+     "kind": "inspect",
+     "exhibit": "STORE_feat_temple_box",
+     "yaw": 328.74,
+     "pitch": -18.56,
+     "label": "THE TEMPLE: THE BOX"
+    },
+    {
+     "kind": "inspect",
+     "exhibit": "STORE_feat_prophets_kit",
+     "yaw": 347.91,
+     "pitch": -21.01,
+     "label": "THE PROPHETS: THE MÜNSTER KIT"
+    },
+    {
+     "kind": "inspect",
+     "exhibit": "STORE_feat_strand_gto",
+     "yaw": 10.12,
+     "pitch": -21.14,
+     "label": "THE STRAND ON GRAND: GET THEM OUT"
+    },
+    {
+     "kind": "inspect",
+     "exhibit": "STORE_pegs",
+     "yaw": 295.35,
+     "pitch": -1.09,
+     "label": "THE CARD GAMES"
+    },
+    {
+     "kind": "inspect",
+     "exhibit": "STORE_dmm",
+     "yaw": 247.08,
+     "pitch": -7.5,
+     "label": "DEAD MAN'S MILE (from I THOUGHT YOU WERE DEAD)"
+    },
+    {
+     "kind": "inspect",
+     "exhibit": "STORE_tower",
+     "yaw": 352.04,
+     "pitch": 4.1,
+     "label": "THE TOWER"
+    },
+    {
+     "kind": "inspect",
+     "exhibit": "STORE_pump",
+     "yaw": 80.07,
+     "pitch": -16.46,
+     "label": "OiL!: THE HOME GAME"
+    }
+   ],
+   "nav": []
+  }
+ },
+ "clips": {
+  "data/store/clips/hallway__palace_mid": 19,
+  "data/store/clips/hallway__store_in": 12,
+  "data/store/clips/palace_entry__palace_mid": 15,
+  "data/store/clips/palace_mid__hallway": 19,
+  "data/store/clips/palace_mid__store_in": 19,
+  "data/store/clips/store_in__hallway": 12,
+  "data/store/clips/store_in__palace_mid": 19,
+  "data/store/clips/store_in__store_pump": 9,
+  "data/store/clips/store_in__store_table": 11,
+  "data/store/clips/store_pump__store_in": 9,
+  "data/store/clips/store_table__store_in": 11
+ },
+ "clip_override": {
+  "data/clips/hallway__palace_mid": "data/store/clips/hallway__palace_mid",
+  "data/clips/palace_entry__palace_mid": "data/store/clips/palace_entry__palace_mid",
+  "data/clips/palace_mid__hallway": "data/store/clips/palace_mid__hallway"
+ },
+ "pano_override": {
+  "hallway": "data/store/pano/hallway.webp",
+  "palace_entry": "data/store/pano/palace_entry.webp",
+  "palace_mid": "data/store/pano/palace_mid.webp"
+ },
+ "add": {
+  "palace_mid": {
+   "nav": [
+    {
+     "kind": "room",
+     "to": "store_in",
+     "label": "ANDERS & PARTNERS",
+     "sub": "the store",
+     "area": "ANDERS & PARTNERS",
+     "route": [
+      {
+       "to": "store_in",
+       "clip": "data/store/clips/palace_mid__store_in",
+       "yaw": 13.69,
+       "pitch": -22.0
+      }
+     ],
+     "dist": 6.0,
+     "yaw": 13.69,
+     "pitch": -22.0
+    }
+   ]
+  },
+  "hallway": {
+   "nav": [
+    {
+     "kind": "room",
+     "to": "store_in",
+     "label": "ANDERS & PARTNERS",
+     "sub": "the store",
+     "area": "ANDERS & PARTNERS",
+     "route": [
+      {
+       "to": "store_in",
+       "clip": "data/store/clips/hallway__store_in",
+       "yaw": 317.96,
+       "pitch": -22.0
+      }
+     ],
+     "dist": 6.0,
+     "yaw": 317.96,
+     "pitch": -22.0
+    }
+   ]
+  }
+ },
+ "exhibits": {
+  "STORE_ersn": {
+   "id": "STORE_ersn",
+   "node": "store_table",
+   "cab": null,
+   "title": "ER$N: THE HOME GAME",
+   "game": "ANDERS & PARTNERS · THE FLAGSHIP",
+   "pitch": "THE WHOLE ENCHILADA · THE TOWER BUNDLE · CORE + EXPANSION: \"One game, two different Tower experiences.\" The Core (the yellow box, the red candle) + the Expansion (the red box, the dynamite: \"Everything's On Track.\") with an ANDERS APPROVED sticker · the BENCHMARK rules sheet.",
+   "controls": null,
+   "launch": [],
+   "clip": null,
+   "secret": false,
+   "labs": []
+  },
+  "STORE_feat_temple_box": {
+   "id": "STORE_feat_temple_box",
+   "node": "store_table",
+   "cab": null,
+   "title": "THE TEMPLE: THE BOX",
+   "game": "NEW FROM THE PARTNERS",
+   "pitch": "card game · 60-card hang-tab tuck box (inside 68 x 93 x 32 mm)",
+   "controls": null,
+   "launch": [],
+   "clip": null,
+   "secret": false,
+   "labs": []
+  },
+  "STORE_feat_prophets_kit": {
+   "id": "STORE_feat_prophets_kit",
+   "node": "store_table",
+   "cab": null,
+   "title": "THE PROPHETS: THE MÜNSTER KIT",
+   "game": "NEW FROM THE PARTNERS",
+   "pitch": "card game · 60-card hang-tab tuck box (inside 68 x 93 x 32 mm)",
+   "controls": null,
+   "launch": [],
+   "clip": null,
+   "secret": false,
+   "labs": []
+  },
+  "STORE_feat_strand_gto": {
+   "id": "STORE_feat_strand_gto",
+   "node": "store_table",
+   "cab": null,
+   "title": "THE STRAND ON GRAND: GET THEM OUT",
+   "game": "NEW FROM THE PARTNERS",
+   "pitch": "card game · peg-hook tuck box (66 x 91 x 20 mm)",
+   "controls": null,
+   "launch": [],
+   "clip": null,
+   "secret": false,
+   "labs": []
+  },
+  "STORE_pegs": {
+   "id": "STORE_pegs",
+   "node": "store_table",
+   "cab": null,
+   "title": "THE CARD GAMES",
+   "game": "ON THE PEGS",
+   "pitch": "THE TEMPLE: THE BOX · THE PROPHETS: THE MÜNSTER KIT · THE STRAND ON GRAND: GET THEM OUT",
+   "controls": null,
+   "launch": [],
+   "clip": null,
+   "secret": false,
+   "labs": []
+  },
+  "STORE_dmm": {
+   "id": "STORE_dmm",
+   "node": "store_table",
+   "cab": null,
+   "title": "DEAD MAN'S MILE (from I THOUGHT YOU WERE DEAD)",
+   "game": "BY THE COUNTER",
+   "pitch": "card game · tuck box (inside 66 x 91 x 20 mm), playtest kit 1",
+   "controls": null,
+   "launch": [],
+   "clip": null,
+   "secret": false,
+   "labs": []
+  },
+  "STORE_tower": {
+   "id": "STORE_tower",
+   "node": "store_table",
+   "cab": null,
+   "title": "THE TOWER",
+   "game": "ER$N: THE HOME GAME",
+   "pitch": "Photographs of the Anders Tower, from the HYSCORE GATEWAY.",
+   "controls": null,
+   "launch": [],
+   "clip": null,
+   "secret": false,
+   "labs": []
+  },
+  "STORE_pump": {
+   "id": "STORE_pump",
+   "node": "store_table",
+   "cab": null,
+   "title": "OiL!: THE HOME GAME",
+   "game": "THE PUMP · TAKE A PICTURE",
+   "pitch": "A rusted OiL! pump off the old station, on its own plinth. Stand on the photo spot.",
+   "controls": null,
+   "launch": [],
+   "clip": null,
+   "secret": false,
+   "labs": []
+  }
+ },
+ "zone": {
+  "area": "ANDERS & PARTNERS",
+  "label": "A&P STORE",
+  "rect": [
+   -14.4,
+   -5.6,
+   30.0,
+   37.4
+  ]
+ },
+ "rooms": {
+  "store_in": {
+   "name": "ANDERS & PARTNERS",
+   "sub": "THE STORE · double-check your career"
+  },
+  "store_table": {
+   "name": "ANDERS & PARTNERS",
+   "sub": "NEW FROM THE PARTNERS · everything's on track"
+  }
+ }
+}

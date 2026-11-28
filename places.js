@@ -3,7 +3,7 @@
 // data/level.json (+ data/gateway.json) at load; nothing here is stored anywhere (no localStorage, no cookies).
 //   deep link:  index.html#<node>            = stand at that stop
 //               index.html#<node>/<exhibit>  = stand there with that game card open
-// Hidden stops stay hidden: the door (the intro), the store (?store only) and the private stairs + the Keep until you
+// Hidden stops stay hidden: the door (the intro) and the private stairs + the Keep until you
 // have been through the secret door (the walk passes `seen`; the directory never lists them).
 'use strict';
 (function () {
@@ -30,7 +30,7 @@
   const tidy = (id) => String(id).replace(/_/g, ' ').toUpperCase();
   function label(L, id) { return NAMES[id] || ((L.rooms || {})[id] || {}).name || tidy(id); }
   function group(n) { return GROUP[n.area] || n.area || 'HYSCORE'; }
-  function hidden(id, seen) { return id === 'door' || /^store_/.test(id) || (!seen && SECRET.test(id)); }
+  function hidden(id, seen) { return id === 'door' || (!seen && SECRET.test(id)); }   // 1128: the store is public
   // a public PLAY link: a live site (https) or a machine page shipped in the bundle; local dev paths never show
   function publicLabs(ex) { return (ex.labs || []).filter((l) => /^https:\/\//.test(l.url) || /^machines\//.test(l.url)); }
   // the stops, grouped by area in walking order: [{area, col, stops:[{id, name, node, cards:[exhibit]}]}]
